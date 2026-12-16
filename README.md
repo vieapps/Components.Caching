@@ -4,7 +4,7 @@ A wrapper component for working with distributed cache
 
 - Ready with .NET Core 2.0+/.NET Framework 4.6.1+
 - In-memory cache as L-1 cache
-- Supporting distributed cache: Redis & Memcached
+- Supporting distributed cache: Redis, Valkey & Memcached
 
 ## NuGet
 
@@ -12,7 +12,7 @@ A wrapper component for working with distributed cache
 
 ## Dependencies
 
-- Redis: [StackExchange.Redis](https://github.com/StackExchange/StackExchange.Redis)
+- Redis/Valkey: [StackExchange.Redis](https://github.com/StackExchange/StackExchange.Redis)
 - Memcached: [VIEApps.Enyim.Caching](https://github.com/vieapps/Enyim.Caching)
 
 ## Configuration (stand-alone/classical apps)

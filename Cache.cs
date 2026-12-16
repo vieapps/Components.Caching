@@ -14,10 +14,6 @@ using Microsoft.Extensions.Logging;
 using CacheUtils;
 #endregion
 
-#if !SIGN
-[assembly: System.Runtime.CompilerServices.InternalsVisibleTo("VIEApps.Components.XUnitTests")]
-#endif
-
 namespace net.vieapps.Components.Caching
 {
 	/// <summary>

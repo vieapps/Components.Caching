@@ -9,13 +9,13 @@
 		<RootNamespace>net.vieapps.Components.Caching</RootNamespace>
 		<AssemblyName>VIEApps.Components.Caching</AssemblyName>
 		<AssemblyTitle>VIEApps NGX Caching</AssemblyTitle>
-		<AssemblyVersion>10.10$(ReleaseVersion)</AssemblyVersion>
-		<FileVersion>10.10$(ReleaseVersion)</FileVersion>
-		<InformationalVersion>10.10.$([System.DateTime]::Now.Year).$([System.DateTime]::Now.Month).$([System.DateTime]::Now.Day)@$(TargetFramework)#sn:$(Sign)#$(ReleaseRevision)</InformationalVersion>
-		<Version>10.10$(ReleaseVersion)$(ReleaseSuffix)</Version>
+		<AssemblyVersion>10.11$(ReleaseVersion)</AssemblyVersion>
+		<FileVersion>10.11$(ReleaseVersion)</FileVersion>
+		<InformationalVersion>10.11.$([System.DateTime]::Now.Year).$([System.DateTime]::Now.Month).$([System.DateTime]::Now.Day)@$(TargetFramework)#sn:$(Sign)#$(ReleaseRevision)</InformationalVersion>
+		<Version>10.11$(ReleaseVersion)$(ReleaseSuffix)</Version>
 		<Product>VIEApps NGX</Product>
 		<Title>VIEApps NGX Caching</Title>
-		<Description>Distributed cache (Redis &amp; Memcached) on .NET</Description>
+		<Description>Distributed cache (Redis, Valkey &amp; Memcached) on .NET</Description>
 		<Copyright>© $([System.DateTime]::Now.Year) VIEApps.net</Copyright>
 		<Authors>VIEApps.net</Authors>
 		<Company>VIEApps.net</Company>
@@ -34,7 +34,7 @@
 		<PackageIcon>Icon.png</PackageIcon>
 		<PackageOutputPath>../</PackageOutputPath>
 		<PackageTags>cache;caching;distributed;distributed-cache;distributed-caching;memcached;redis;vieapps;vieapps.components</PackageTags>
-		<PackageReleaseNotes>Monitors</PackageReleaseNotes>
+		<PackageReleaseNotes>.NET 11 with monitoring</PackageReleaseNotes>
 		<PackageProjectUrl>https://vieapps.net/</PackageProjectUrl>
 		<RepositoryUrl>https://github.com/vieapps/Components.Caching</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
@@ -50,10 +50,12 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="10.0.0" />
-		<PackageReference Include="StackExchange.Redis" Version="2.13.17" />
-		<PackageReference Include="VIEApps.Enyim.Caching" Version="10.10.2606.1" Condition="'$(GeneratePackage)' != 'true'" />
-		<PackageReference Include="VIEApps.Enyim.Caching$(PackageSuffix)" Version="10.10$(ReleaseVersion)" Condition="'$(GeneratePackage)' == 'true'" />
+		<PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="11.0.1" />
+		<PackageReference Include="StackExchange.Redis" Version="3.5.0" />
+		<PackageReference Include="System.IO.Hashing" Version="11.0.1" />
+		<PackageReference Include="System.Threading.Channels" Version="11.0.1" />
+		<PackageReference Include="VIEApps.Enyim.Caching" Version="10.11.2612.3" Condition="'$(GeneratePackage)' != 'true'" />
+		<PackageReference Include="VIEApps.Enyim.Caching$(PackageSuffix)" Version="10.11$(ReleaseVersion)" Condition="'$(GeneratePackage)' == 'true'" />
 	</ItemGroup>
 
 </Project>
